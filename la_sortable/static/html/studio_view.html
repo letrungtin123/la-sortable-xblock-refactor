@@ -1,0 +1,47 @@
+<div class="sortable-studio-wrapper" style="padding: 20px; font-family: sans-serif;">
+    <h3 style="font-size: 1.2rem; font-weight: bold; margin-bottom: 20px;">Trình Thiết Kế Bài Tập Sắp Xếp</h3>
+
+    <div style="display: flex; gap: 20px;">
+        <!-- Left: Form Input -->
+        <div style="flex: 1; border-right: 1px solid #ccc; padding-right: 20px;">
+            <div style="margin-bottom: 15px;">
+                <label style="display: block; font-weight: bold; margin-bottom: 5px;">Tên bài tập</label>
+                <input type="text" id="sortable-display-name" value="{self.display_name}" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+            </div>
+
+            <div style="margin-bottom: 15px;">
+                <label style="display: block; font-weight: bold; margin-bottom: 5px;">Đề bài / Mô tả câu hỏi</label>
+                <textarea id="sortable-question-text" rows="3" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; resize: vertical;">{question_text}</textarea>
+            </div>
+
+            <hr style="margin: 20px 0;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                <h4 style="font-weight: bold; margin: 0;">Danh sách mục (Thứ tự đúng)</h4>
+                <button type="button" id="btn-add-item" style="background: #28a745; color: white; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer;">+ Thêm mục</button>
+            </div>
+            <small style="color: #666; display: block; margin-bottom: 10px;">Nhập các mục theo đúng thứ tự. Hệ thống sẽ tự xáo trộn khi hiển thị cho học viên.</small>
+
+            <div id="item-list-container" style="display: flex; flex-direction: column; gap: 10px;">
+                <!-- JS sẽ render form vào đây -->
+            </div>
+        </div>
+
+        <!-- Right: Preview -->
+        <div style="flex: 1; padding-left: 10px;">
+            <h4 style="font-weight: bold; margin-bottom: 15px; text-align: center;">Xem trước (Thứ tự đúng)</h4>
+
+            <div id="sortable-preview" style="display: flex; flex-direction: column; gap: 8px; background: #f8f9fa; padding: 20px; border-radius: 8px; border: 1px dashed #ccc; min-height: 200px;">
+                <!-- JS sẽ render preview vào đây -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Data Bridge -->
+    <div id="sortable-data-bridge" data-raw='{data_json}' style="display: none;"></div>
+    <div id="sortable-error-message" style="color: red; padding: 10px; border: 1px solid red; background: #fff1f0; margin: 15px 0; display: none;"></div>
+
+    <div style="display: flex; gap: 10px; margin-top: 20px; padding-top: 15px; border-top: 1px solid #eee;">
+        <button class="save-button" style="padding: 10px 20px; background-color: #0075b4; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">Lưu lại thiết kế</button>
+        <button class="cancel-button" style="padding: 10px 20px; background-color: #f5f5f5; color: #333; border: 1px solid #ccc; border-radius: 4px; cursor: pointer;">Hủy bỏ</button>
+    </div>
+</div>

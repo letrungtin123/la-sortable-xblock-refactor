@@ -1,0 +1,5 @@
+Metadata-Version: 2.1
+Name: la-sortable-xblock
+Version: 0.1.0
+Summary: A sortable ordering problem XBlock for Open edX that integrates with React frontends.
+Requires-Dist: XBlock

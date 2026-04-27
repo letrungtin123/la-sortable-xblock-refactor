@@ -1,0 +1,11 @@
+setup.py
+la_sortable/__init__.py
+la_sortable/la_sortable.py
+la_sortable/static/html/studio_view.html
+la_sortable/static/js/studio_view.js
+la_sortable_xblock.egg-info/PKG-INFO
+la_sortable_xblock.egg-info/SOURCES.txt
+la_sortable_xblock.egg-info/dependency_links.txt
+la_sortable_xblock.egg-info/entry_points.txt
+la_sortable_xblock.egg-info/requires.txt
+la_sortable_xblock.egg-info/top_level.txt
